@@ -1,0 +1,128 @@
+[
+    {
+        "id": 1,
+        "nombre": "Arroz Grano de Oro (1 Kg)",
+        "precio": 8.5,
+        "categoria": "Abarrotes",
+        "stock": 46
+    },
+    {
+        "id": 2,
+        "nombre": "Aceite Fino (1 Litro)",
+        "precio": 13.0,
+        "categoria": "Abarrotes",
+        "stock": 39
+    },
+    {
+        "id": 3,
+        "nombre": "Fideo Lanzo Espagueti (1 Kg)",
+        "precio": 9.0,
+        "categoria": "Abarrotes",
+        "stock": 60
+    },
+    {
+        "id": 4,
+        "nombre": "Azucar Guabira (1 Kg)",
+        "precio": 6.5,
+        "categoria": "Abarrotes",
+        "stock": 80
+    },
+    {
+        "id": 5,
+        "nombre": "Harina FAM (1 Kg)",
+        "precio": 7.0,
+        "categoria": "Abarrotes",
+        "stock": 45
+    },
+    {
+        "id": 6,
+        "nombre": "Carne de Res - Lomito (1 Kg)",
+        "precio": 45.0,
+        "categoria": "Carnes",
+        "stock": 15
+    },
+    {
+        "id": 7,
+        "nombre": "Pollo Entero Sofia (1 Kg)",
+        "precio": 16.5,
+        "categoria": "Carnes",
+        "stock": 30
+    },
+    {
+        "id": 8,
+        "nombre": "Chuleta de Cerdo (1 Kg)",
+        "precio": 28.0,
+        "categoria": "Carnes",
+        "stock": 20
+    },
+    {
+        "id": 10,
+        "nombre": "Leche Entera Pil (1 Litro)",
+        "precio": 6.5,
+        "categoria": "L\u00e1cteos",
+        "stock": 100
+    },
+    {
+        "id": 11,
+        "nombre": "Yogurt Frutilla Pil (1 Litro)",
+        "precio": 12.5,
+        "categoria": "L\u00e1cteos",
+        "stock": 25
+    },
+    {
+        "id": 14,
+        "nombre": "Pan Molde Bimbo Grande",
+        "precio": 18.0,
+        "categoria": "Panader\u00eda",
+        "stock": 20
+    },
+    {
+        "id": 16,
+        "nombre": "Galletas Agua Mabel",
+        "precio": 7.5,
+        "categoria": "Panader\u00eda",
+        "stock": 50
+    },
+    {
+        "id": 17,
+        "nombre": "Coca Cola Original (3 Litros)",
+        "precio": 14.5,
+        "categoria": "Bebidas",
+        "stock": 60
+    },
+    {
+        "id": 18,
+        "nombre": "Agua Vital sin Gas (2 Litros)",
+        "precio": 6.0,
+        "categoria": "Bebidas",
+        "stock": 70
+    },
+    {
+        "id": 25,
+        "nombre": "Detergente Omo Max (1 Kg)",
+        "precio": 18.5,
+        "categoria": "Limpieza",
+        "stock": 25
+    },
+    {
+        "id": 28,
+        "nombre": "Papel Higienico Scott (4 rollos)",
+        "precio": 12.0,
+        "categoria": "Limpieza",
+        "stock": 50
+    },
+    {
+        "id": 29,
+        "nombre": "Pasta de Dientes Colgate Max",
+        "precio": 12.0,
+        "categoria": "Cuidado Personal",
+        "stock": 40
+    },
+    {
+        "id": 31,
+        "nombre": "Jaboncillo Liquido Protex",
+        "precio": 15.0,
+        "categoria": "Cuidado Personal",
+        "stock": 35
+    }
+]
