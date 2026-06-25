@@ -3,7 +3,7 @@
 Este proyecto integrador implementa un simulador de comercio electrónico con interfaz gráfica interactiva, aplicando el paradigma de Programación Orientada a Objetos (POO) en Python y persistencia local en archivos estructurados JSON.
 
 ## 👥 Integrantes del Grupo
-* Alumno Postulante (Escribe tu Nombre Completo aquí)
+* victor mauricio sacud veizaga 
 
 ## 🛠️ Tecnologías Utilizadas
 * Python 3.10+
